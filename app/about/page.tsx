@@ -60,7 +60,7 @@ const stats = [
   { value: "24/7", label: "Call Answering" },
   { value: "< 3s", label: "Answer Speed" },
   { value: "30 min", label: "Setup Time" },
-  { value: "50", label: "Active Users" },
+  { value: "£59", label: "Monthly Plans From" },
 ]
 
 export const revalidate = 3600
