@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     question: "Can Katie book gas safety appointments directly into my calendar?",
-    answer: "Yes. Katie checks your connected calendar availability and offers specific time slots to customers. When they confirm, the appointment is saved to your calendar and both parties receive confirmation. For CP12s, she can offer morning or afternoon slots. For boiler breakdowns and gas leaks, she flags them for immediate callback with an emergency tag.",
+    answer: "Yes, with Google Calendar. Katie asks the caller which day suits and offers only days you're free. When you accept the job on WhatsApp, it goes into your diary and the customer is told. For boiler breakdowns and gas leaks, she flags them for immediate callback with an emergency tag.",
   },
   {
     question: "What happens if Katie can't handle a complex gas enquiry?",

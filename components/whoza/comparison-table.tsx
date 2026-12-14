@@ -55,7 +55,7 @@ const groups: Group[] = [
       { outcome: "Accept, call back or decline with one tap", whoza: "yes", typical: "no" },
       { outcome: "AI call notes + searchable transcripts", whoza: "yes", typical: "no" },
       { outcome: "Choice of 12 UK voices, name your own assistant", whoza: "yes", typical: "no" },
-      { outcome: "Booking automation + calendar sync (Google, Outlook, Apple)", whoza: "yes", typical: "no" },
+      { outcome: "Google Calendar sync: accepted jobs go in your diary", whoza: "yes", typical: "no" },
       { outcome: "Customer confirmation & follow-up sent automatically", whoza: "yes", typical: "no" },
     ],
   },

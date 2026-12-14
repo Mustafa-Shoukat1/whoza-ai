@@ -194,7 +194,7 @@ export default function ForTilersPage() {
               answer: "She captures room type, tile type, area size, pattern preference, and budget.",
             },            {
               label: "Schedule sync",
-              answer: "Katie checks your diary and offers customers specific appointment slots.",
+              answer: "Katie asks which day suits and adds the job to your Google Calendar when you accept it.",
             },            {
               label: "Commercial tagging",
               answer: "Bathroom and kitchen fitting company enquiries are flagged for priority follow-up.",

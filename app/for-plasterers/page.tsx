@@ -194,7 +194,7 @@ export default function ForPlasterersPage() {
               answer: "She captures room dimensions, surface condition, finish type, and budget in 45 seconds.",
             },            {
               label: "Schedule sync",
-              answer: "Katie checks your availability and offers customers specific booking slots.",
+              answer: "Katie asks which day suits and adds the job to your Google Calendar when you accept it.",
             },            {
               label: "Commercial tagging",
               answer: "Large commercial plastering contracts are flagged for priority follow-up.",

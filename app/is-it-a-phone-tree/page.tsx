@@ -71,7 +71,7 @@ export default function IsItAPhoneTreePage() {
               Katie asks what's wrong. She listens to the answer: the actual answer, in the caller's own words, not a number they've pressed. Then she asks the next sensible question, the way a good receptionist would.
             </p>
             <p className="text-[var(--v2-body)] leading-relaxed">
-              Burst pipe under the sink? She knows that's urgent, and she'll say so. She asks for the postcode, checks your diary, and offers a time. The caller doesn't press anything. They just talk.
+              Burst pipe under the sink? She knows that's urgent, and she'll say so. She asks for the postcode and which day suits. The caller doesn't press anything. They just talk.
             </p>
           </section>
 
@@ -118,10 +118,10 @@ export default function IsItAPhoneTreePage() {
               If the caller would rather talk to you, they say so and she puts them through. No menu. No queue. No "your call is important to us."
             </p>
             <p className="text-[var(--v2-body)] leading-relaxed mb-4">
-              The transfer works if you're available to answer. If you're up a ladder and can't take it, she takes the details and books them in, same as always. We state this constraint honestly because the honesty is what makes the rest credible.
+              The transfer works if you're available to answer. If you're up a ladder and can't take it, she takes the details and sends you the job, same as always. We state this constraint honestly because the honesty is what makes the rest credible.
             </p>
             <p className="text-[var(--v2-body)] leading-relaxed">
-              If you don't pick up, it falls back to booking or message capture. The caller still gets what they need: their job logged, their time booked, their details captured. They don't get dropped into a void.
+              If you don't pick up, it falls back to taking the job details. The caller still gets what they need: their job logged, their time booked, their details captured. They don't get dropped into a void.
             </p>
           </section>
 

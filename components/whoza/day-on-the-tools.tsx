@@ -25,7 +25,7 @@ const MOMENTS: { time: string; where: string; what: string; feature: string; ico
   {
     time: "10:45",
     where: "Under a sink with both hands full.",
-    what: "A caller wanted Thursday morning. Katie checked your diary and booked 10:00.",
+    what: "A caller wanted Thursday. Katie checked your diary, and when you accepted, it went in.",
     feature: "Booked into your calendar",
     icon: CalendarCheck,
   },

@@ -63,12 +63,12 @@ const faqs = [
   },
   {
     question: "What integrations does whoza.ai support?",
-    answer: "whoza.ai integrates with Google Calendar, Outlook, Apple Calendar, WhatsApp Business, Zapier, Make, Stripe, Twilio, and Supabase. Custom integrations are available on request. See the full list at /integrations.",
+    answer: "whoza.ai integrates with Google Calendar, WhatsApp Business, Zapier, Make, Stripe, Twilio, and Supabase. Custom integrations are available on request. See the full list at /integrations.",
     category: "General",
   },
   {
     question: "Can whoza.ai book appointments into my calendar?",
-    answer: "Yes, on every plan. The AI checks your calendar (Google, Outlook, or Apple) before offering slots, then adds confirmed bookings directly. No double-bookings. Learn more at /booking.",
+    answer: "Yes, with Google Calendar, on every plan. Katie asks each caller which day suits, and when you accept the job on WhatsApp it goes into your diary. Nothing is booked without you. Learn more at /booking.",
     category: "General",
   },
   {

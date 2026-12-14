@@ -95,8 +95,8 @@ const MENUS: NavMenu[] = [
         links: [
           { label: "How it works", href: "/how-it-works", description: "How Katie answers, qualifies and books your calls", icon: PhoneCall },
           { label: "Meet the team", href: "/#team", description: "Katie, Mark, Claire and Rex: calls, reviews and insights", icon: Users },
-          { label: "Booking", href: "/booking", description: "Checks your calendar first, so no double-bookings", icon: CalendarCheck },
-          { label: "Integrations", href: "/integrations", description: "Google Calendar, Outlook, WhatsApp, Zapier and more", icon: Plug },
+          { label: "Booking", href: "/booking", description: "Accepted jobs go straight into your Google Calendar", icon: CalendarCheck },
+          { label: "Integrations", href: "/integrations", description: "Google Calendar, WhatsApp, Zapier and more", icon: Plug },
           { label: "Voice accents", href: "/accents", description: "12+ UK accents: Scottish, English, Welsh and Irish", icon: Mic },
           { label: "Multi-location", href: "/multi-location", description: "Several locations or depots, one dashboard", icon: Building2 },
           { label: "Call recording & data", href: "/call-recording", description: "Written transcripts only, no audio recordings", icon: FileText },

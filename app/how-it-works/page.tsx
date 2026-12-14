@@ -60,7 +60,7 @@ const howItWorksFaqs = [
   },
   {
     question: "Can Katie book appointments into my calendar?",
-    answer: "Yes. Katie checks your connected calendar (Google, Outlook, or Apple) for available slots and offers them to the customer. When they confirm, the booking is saved and both parties receive confirmation. No double-bookings, no back-and-forth scheduling calls.",
+    answer: "Yes, with Google Calendar. Katie asks the caller which day suits and offers only days you're free. When you accept the job on WhatsApp, it goes into your diary and the customer is told. Nothing is booked without you.",
   },
   {
     question: "What happens if Katie can't handle a complex enquiry?",
@@ -82,7 +82,7 @@ const steps = [
   {
     icon: MessageSquare,
     title: "3. Handles Every Enquiry",
-    description: "Katie greets callers professionally, asks the right qualifying questions, checks your diary, and gives accurate quotes using your pricing rules.",
+    description: "Katie greets callers professionally, asks the right qualifying questions, and answers from your own price list and FAQs.",
   },
   {
     icon: BarChart3,

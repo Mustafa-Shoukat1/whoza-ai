@@ -7,14 +7,14 @@ import { ArrowRight, Calendar, MessageSquare, Zap, Phone, Database, Check } from
 export const metadata: Metadata = {
   metadataBase: new URL("https://whoza.ai"),
   title: "Integrations: Connect whoza.ai to Your Tools | UK Trades",
-  description: "whoza.ai integrates with Google Calendar, Outlook, Apple Calendar, WhatsApp, Zapier, Make, Stripe, Twilio, Supabase, and more. Built for UK tradespeople.",
+  description: "whoza.ai integrates with Google Calendar, WhatsApp, Zapier, Make, Stripe, Twilio, Supabase, and more. Built for UK tradespeople.",
   openGraph: {
     type: "website",
     locale: "en_GB",
     url: "https://whoza.ai/integrations",
     siteName: "Whoza.ai",
     title: "Integrations: Connect whoza.ai to Your Tools | UK Trades",
-    description: "whoza.ai integrates with Google Calendar, Outlook, Apple Calendar, WhatsApp, Zapier, Make, Stripe, Twilio, Supabase, and more. Built for UK tradespeople.",
+    description: "whoza.ai integrates with Google Calendar, WhatsApp, Zapier, Make, Stripe, Twilio, Supabase, and more. Built for UK tradespeople.",
     images: [{ url: "https://whoza.ai/og-image.webp", width: 1200, height: 630, alt: "Whoza.ai Integrations" }],
   },
   alternates: {
@@ -30,20 +30,8 @@ const integrations = [
     items: [
       {
         name: "Google Calendar",
-        desc: "Two-way sync. AI checks availability before booking.",
-        detail: "Katie reads your Google Calendar in real time before offering slots to callers. When a customer confirms, the booking drops straight into your calendar with all job details pre-filled. No double-bookings, no back-and-forth. Supports multiple calendars and shared family or team calendars.",
-        icon: Calendar,
-      },
-      {
-        name: "Outlook Calendar",
-        desc: "Microsoft 365 and Exchange integration.",
-        detail: "Full integration with Microsoft 365 and Exchange Online. Katie checks your Outlook availability, respects your working hours, and writes confirmed bookings directly to your calendar. Ideal for tradespeople running their business on Microsoft tools.",
-        icon: Calendar,
-      },
-      {
-        name: "Apple Calendar",
-        desc: "iCloud calendar sync for Mac/iPhone users.",
-        detail: "Seamless iCloud calendar sync. Katie checks your Apple Calendar free slots, creates events with caller details, and sends you a WhatsApp summary. Perfect if you run your diary from an iPhone or Mac and want everything in one place.",
+        desc: "Accepted jobs go straight into your diary.",
+        detail: "Katie offers callers only the days your Google Calendar shows you free. When you accept the job on WhatsApp, it goes into your calendar with the customer's details. Connect or disconnect it from Calendar & Booking in your dashboard.",
         icon: Calendar,
       },
     ],

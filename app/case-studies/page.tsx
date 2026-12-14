@@ -42,7 +42,7 @@ const caseStudies = [
     metricLabel: "answer rate achieved",
     quote: "Before whoza.ai, we were losing jobs because we couldn't answer the phone on site. Now Katie handles every call and we only speak to qualified leads.",
     situation: "A two-person electrical contracting business in North London was missing 60% of incoming calls. The owner was on site all day, his apprentice was not authorised to quote, and voicemail was capturing fewer than one in five enquiries. Emergency callouts, their highest-margin work, were walking straight to competitors.",
-    change: "They forwarded their existing business number to whoza.ai and set Katie up with their services, pricing, and area coverage. Katie now answers every call instantly, qualifies the job type, checks calendar availability, and delivers structured enquiries to WhatsApp.",
+    change: "They forwarded their existing business number to whoza.ai and set Katie up with their services, pricing, and area coverage. Katie now answers every call instantly, qualifies the job type, asks which day suits, and delivers structured enquiries to WhatsApp.",
     outcome: "Within four weeks, their answer rate climbed from 40% to 98%. Emergency call bookings doubled. The owner stopped checking voicemail entirely and now only returns calls to pre-qualified leads. Estimated annual revenue impact: £18,000 to £24,000 in recovered emergency work.",
   },
   {
@@ -53,7 +53,7 @@ const caseStudies = [
     metricLabel: "increase in emergency bookings",
     quote: "Emergency calls come in at all hours. Katie qualifies them instantly and sends the urgent ones straight to my phone. I haven't missed a single emergency since.",
     situation: "A self-employed heating engineer in Manchester covered a 15-mile radius including Oldham and Stockport. Boiler breakdown calls peaked at 8 to 12 per day in winter, but he could only answer 2 to 3 while working. The rest went to voicemail or rang out. His biggest frustration: losing £400 to £600 emergency callout fees because he was under a floor or in a loft.",
-    change: "He set up whoza.ai with emergency-flagging rules. Katie asks callers about boiler symptoms, property type, and urgency. RED-flagged emergencies (no heating, vulnerable occupants, leak risk) are pushed to his phone immediately. AMBER enquiries queue for callback. GREEN routine services are scheduled directly into his calendar.",
+    change: "He set up whoza.ai with emergency-flagging rules. Katie asks callers about boiler symptoms, property type, and urgency. RED-flagged emergencies (no heating, vulnerable occupants, leak risk) are pushed to his phone immediately. AMBER enquiries queue for callback. GREEN routine jobs go into his calendar when he accepts them.",
     outcome: "Emergency call bookings doubled in the first month. He captured 23 emergency calls that would have previously been missed. His callback time dropped from 4+ hours to under 15 minutes for urgent jobs. Customer satisfaction improved because every caller got an immediate answer, even when he was unreachable.",
   },
   {
@@ -64,7 +64,7 @@ const caseStudies = [
     metricLabel: "annual savings vs. full-time hire",
     quote: "We considered hiring a receptionist but whoza.ai costs a fraction and works 24/7. Katie books surveys, qualifies leads, and handles the routine enquiries we used to miss.",
     situation: "A roofing company with three crews was growing fast but drowning in admin. They received 40 to 60 calls per week across enquiries, supplier calls, and existing customers. The owner spent 2 to 3 hours daily on the phone instead of pricing jobs or managing sites. They considered hiring a full-time receptionist at £20,000 to £25,000 per year but worried about evening and weekend coverage.",
-    change: "They deployed whoza.ai across all incoming lines. Katie handles new enquiries, qualifies roof type and urgency, books survey appointments directly into the shared calendar, and filters supplier calls. The owner and his surveyors now receive only pre-qualified leads with full context.",
+    change: "They deployed whoza.ai across all incoming lines. Katie handles new enquiries, qualifies roof type and urgency, asks which day suits for a survey, and filters supplier calls. The owner and his surveyors now receive only pre-qualified leads with full context.",
     outcome: "They eliminated the need for a receptionist hire entirely. Survey bookings increased 40% because Katie answers during evenings and Saturdays when the office is closed. The owner reclaimed 10 to 15 hours per week for quoting and site management. Annual cost avoided: £20,000+ in salary, NI, and desk space.",
   },
 ]

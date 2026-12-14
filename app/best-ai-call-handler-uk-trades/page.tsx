@@ -293,7 +293,7 @@ const faqs = [
   },
   {
     question: "Can an AI call handler book jobs into my calendar?",
-    answer: "Yes. Most AI call handlers (including whoza.ai, Clara, and Moneypenny) can integrate with your calendar to book appointments directly. whoza.ai sends booking confirmations via WhatsApp.",
+    answer: "Some can. whoza.ai connects to Google Calendar: Katie asks the caller which day suits, and the job goes into your diary when you accept it on WhatsApp.",
   },
   {
     question: "What happens to calls outside business hours?",

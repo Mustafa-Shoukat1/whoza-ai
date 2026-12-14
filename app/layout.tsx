@@ -156,7 +156,7 @@ export default function RootLayout({
                 "featureList": [
                   "24/7 AI call answering with UK-accented voices",
                   "Instant WhatsApp alerts with full call details",
-                  "Google Calendar and Outlook integration",
+                  "Google Calendar integration",
                   "Automated Google review requests",
                   "Competitor analysis and tracking",
                   "Unlimited simultaneous calls",

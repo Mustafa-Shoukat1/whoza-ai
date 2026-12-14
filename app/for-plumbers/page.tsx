@@ -81,7 +81,7 @@ const faqs = [
   },
   {
     question: "Can Katie book plumbing appointments directly into my calendar?",
-    answer: "Yes. Katie checks your connected calendar availability and offers specific time slots to customers. When they confirm, the appointment is saved to your calendar and both parties receive confirmation. You can also tap 'Accept' or 'Call Back' in your WhatsApp alert to manage enquiries manually.",
+    answer: "Yes, with Google Calendar. Katie asks the caller which day suits and offers only days you're free. When you accept the job on WhatsApp, it goes into your diary and the customer is told. You can also tap 'Accept' or 'Call Back' in your WhatsApp alert to manage enquiries manually.",
   },
   {
     question: "What happens if Katie can't handle a complex plumbing enquiry?",
@@ -229,7 +229,7 @@ export default function ForPlumbersPage() {
             },
             {
               label: "Calendar sync",
-              answer: "Katie checks your connected calendar and offers customers specific appointment slots. When they confirm, the booking is saved and both parties get confirmation.",
+              answer: "Connect Google Calendar and Katie asks each caller which day suits. When you accept the job on WhatsApp, it goes into your diary.",
             },
             {
               label: "WhatsApp delivery",

@@ -280,7 +280,7 @@ export default function ForRoofersPage() {
             },
             {
               label: "Calendar sync",
-              answer: "Katie checks your connected calendar and offers customers specific appointment slots. When they confirm, the booking is saved and both parties get confirmation.",
+              answer: "Connect Google Calendar and Katie asks each caller which day suits. When you accept the job on WhatsApp, it goes into your diary.",
             },
             {
               label: "WhatsApp delivery",

@@ -286,7 +286,7 @@ export default function ForPaintersDecoratorsPage() {
               answer: "Office and commercial painting contracts are flagged for priority follow-up.",
             },            {
               label: "Schedule sync",
-              answer: "Katie checks your diary and offers customers specific appointment slots.",
+              answer: "Katie asks which day suits and adds the job to your Google Calendar when you accept it.",
             },            {
               label: "WhatsApp brief",
               answer: "You get full project details on your phone before calling back.",

@@ -7,14 +7,14 @@ import { Calendar, Clock, Check, ArrowRight, Zap } from "lucide-react"
 export const metadata: Metadata = {
   metadataBase: new URL("https://whoza.ai"),
   title: "AI Booking & Scheduling | whoza.ai Calendar Integration",
-  description: "whoza.ai checks your calendar before booking jobs. Google Calendar, Outlook, Apple Calendar. No double-bookings. Built for UK tradespeople.",
+  description: "Connect Google Calendar: Katie asks callers which day suits, and jobs you accept go straight into your diary. Nothing is booked without you.",
   openGraph: {
     type: "website",
     locale: "en_GB",
     url: "https://whoza.ai/booking",
     siteName: "Whoza.ai",
     title: "AI Booking & Scheduling | whoza.ai Calendar Integration",
-    description: "whoza.ai checks your calendar before booking jobs. Google Calendar, Outlook, Apple Calendar. No double-bookings. Built for UK tradespeople.",
+    description: "Connect Google Calendar: Katie asks callers which day suits, and jobs you accept go straight into your diary. Nothing is booked without you.",
     images: [{ url: "https://whoza.ai/og-image.webp", width: 1200, height: 630, alt: "Whoza.ai Booking" }],
   },
   alternates: {
@@ -30,23 +30,21 @@ const steps = [
     desc: "The AI asks what needs doing, where, and when it is needed. It captures urgency, property type, and estimated scope.",
   },
   {
-    title: "AI Checks Your Calendar",
-    desc: "Before offering a slot, the AI reads your connected calendar (Google, Outlook, or Apple) to see when you are actually free.",
+    title: "Katie Asks Which Day Suits",
+    desc: "Katie offers the caller only the days you work and your Google Calendar shows you free. She never promises an exact time.",
   },
   {
-    title: "Offers Available Slots",
-    desc: "The AI offers 2 to 3 time slots that work for both you and the caller. The caller picks one, or asks for alternatives.",
+    title: "You Accept on WhatsApp",
+    desc: "The job comes to your WhatsApp with the day the caller picked. Nothing is booked until you reply ACCEPT.",
   },
   {
-    title: "Booking Confirmed",
-    desc: "The job is added to your calendar instantly. You get a WhatsApp summary with the booking details. The caller gets confirmation.",
+    title: "In Your Diary",
+    desc: "Once you accept, the job goes into your Google Calendar with the customer's details, and the caller is told it was accepted.",
   },
 ]
 
 const calendars = [
-  { name: "Google Calendar", desc: "Most popular. Two-way sync. Checks availability in real time." },
-  { name: "Outlook / Microsoft 365", desc: "Business-standard. Works with Exchange and Office 365 accounts." },
-  { name: "Apple Calendar", desc: "iCloud sync for iPhone and Mac users. Seamless integration." },
+  { name: "Google Calendar", desc: "Connect it from Calendar & Booking in your dashboard. Disconnect any time." },
 ]
 
 export default function BookingPage() {
@@ -67,7 +65,7 @@ export default function BookingPage() {
             Never Double-Book Again
           </h1>
           <p className="text-[var(--v2-body)] max-w-2xl text-lg">
-            whoza.ai checks your calendar before confirming any job. Google Calendar, Outlook, Apple Calendar: all supported. Available on every plan.
+            Connect Google Calendar and the jobs you accept go straight into your diary. Available on every plan.
           </p>
         </div>
 
@@ -104,12 +102,12 @@ export default function BookingPage() {
         <section className="bg-white border border-[var(--v2-line)] rounded-2xl p-8 mb-16">
           <h2 className="text-2xl font-semibold mb-4">What the AI Actually Does</h2>
           <ul className="space-y-3 text-[var(--v2-body)]">
-            <li className="flex items-start gap-3"><Check className="w-5 h-5 text-[var(--v2-green)] shrink-0 mt-0.5" /> Reads your calendar in real time before offering slots</li>
+            <li className="flex items-start gap-3"><Check className="w-5 h-5 text-[var(--v2-green)] shrink-0 mt-0.5" /> Offers only the days your calendar shows you free</li>
             <li className="flex items-start gap-3"><Check className="w-5 h-5 text-[var(--v2-green)] shrink-0 mt-0.5" /> Respects working hours and blocked-out days</li>
-            <li className="flex items-start gap-3"><Check className="w-5 h-5 text-[var(--v2-green)] shrink-0 mt-0.5" /> Adds confirmed bookings directly to your calendar</li>
+            <li className="flex items-start gap-3"><Check className="w-5 h-5 text-[var(--v2-green)] shrink-0 mt-0.5" /> Adds jobs to your calendar when you accept them</li>
             <li className="flex items-start gap-3"><Check className="w-5 h-5 text-[var(--v2-green)] shrink-0 mt-0.5" /> Sends you a WhatsApp summary with all details</li>
             <li className="flex items-start gap-3"><Check className="w-5 h-5 text-[var(--v2-green)] shrink-0 mt-0.5" /> Flags urgent jobs that need same-day attention</li>
-            <li className="flex items-start gap-3"><Check className="w-5 h-5 text-[var(--v2-green)] shrink-0 mt-0.5" /> Learns your preferences over time (preferred times, travel radius)</li>
+            <li className="flex items-start gap-3"><Check className="w-5 h-5 text-[var(--v2-green)] shrink-0 mt-0.5" /> Never promises a time: you confirm it with the customer</li>
           </ul>
         </section>
 
@@ -125,16 +123,16 @@ export default function BookingPage() {
             Not "someone will call you back." Not a message in a queue. A live transfer, on that call, to your phone.
           </p>
           <p className="text-[var(--v2-body)] leading-relaxed mb-4">
-            If you're up a ladder and can't take it, she takes the details and books them in, same as always. But the choice is the customer's, not the software's.
+            If you're up a ladder and can't take it, she takes the details and sends you the job, same as always. But the choice is the customer's, not the software's.
           </p>
           <p className="text-[var(--v2-muted)] text-sm leading-relaxed">
-            Transfer only works if you're available to answer. If you don't pick up, it falls back to booking or message capture, so the caller never gets left hanging.
+            Transfer only works if you're available to answer. If you don't pick up, it falls back to taking the job details, so the caller never gets left hanging.
           </p>
         </section>
 
         <section className="text-center">
           <p className="text-[var(--v2-body)] mb-6">
-            Calendar integration is included on every plan: Starter, Growth, Pro, and Scale.
+            Google Calendar connection is included on every plan: Starter, Growth and Pro.
           </p>
           <a
             href="/pricing"

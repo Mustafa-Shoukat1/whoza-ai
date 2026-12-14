@@ -71,7 +71,7 @@ export default function WillMyCustomersMindPage() {
               Not many, but some. And if anyone asks Katie directly whether she's an AI, she says yes. We don't pretend otherwise. Pretending is how you lose trust, not how you keep it.
             </p>
             <p className="text-[var(--v2-body)] leading-relaxed">
-              And if they'd rather speak to you, they can. Ask for a human and Katie puts you on: a real transfer, not a promise to ring back later. The transfer only works if you're available to answer. If you don't pick up, it falls back to booking or message capture. We say that plainly because the honesty is what makes the rest credible.
+              And if they'd rather speak to you, they can. Ask for a human and Katie puts you on: a real transfer, not a promise to ring back later. The transfer only works if you're available to answer. If you don't pick up, it falls back to taking the job details. We say that plainly because the honesty is what makes the rest credible.
             </p>
           </section>
 
@@ -97,7 +97,7 @@ export default function WillMyCustomersMindPage() {
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-[var(--v2-ink)] mb-4">What People Actually Resent</h2>
             <p className="text-[var(--v2-body)] leading-relaxed mb-4">
-              The people who resent an AI are the ones who wanted help and got a machine that couldn't give it. That isn't this. Katie takes the job, checks your diary, and books it. The caller gets exactly what they rang for: a tradesperson turning up.
+              The people who resent an AI are the ones who wanted help and got a machine that couldn't give it. That isn't this. Katie takes the job and sends it to you to accept. The caller gets exactly what they rang for: a tradesperson turning up.
             </p>
             <p className="text-[var(--v2-body)] leading-relaxed">
               She captures the postcode, the job type, the urgency, and the best time to call back. She sends it all to your WhatsApp in a message you can read in five seconds. Two taps to accept the job. One tap to call back.
@@ -155,7 +155,7 @@ export default function WillMyCustomersMindPage() {
               Yes. If a caller says "I'd rather speak to the plumber," Katie transfers them to you on that call. Not "someone will call you back." Not a message in a queue. A live transfer, to your phone, right then.
             </p>
             <p className="text-[var(--v2-body)] leading-relaxed">
-              If you're up a ladder and can't take it, she takes the details and books them in, same as always. But the choice is the customer's, not the software's. That's the difference between a phone tree and a real assistant.
+              If you're up a ladder and can't take it, she takes the details and sends you the job, same as always. But the choice is the customer's, not the software's. That's the difference between a phone tree and a real assistant.
             </p>
           </section>
         </div>

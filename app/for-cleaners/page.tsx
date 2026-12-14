@@ -194,7 +194,7 @@ export default function ForCleanersPage() {
               answer: "She captures property type, cleaning scope, frequency, and special requirements in under a minute.",
             },            {
               label: "Schedule sync",
-              answer: "Katie checks your availability and offers customers specific booking slots.",
+              answer: "Katie asks which day suits and adds the job to your Google Calendar when you accept it.",
             },            {
               label: "Commercial tagging",
               answer: "Office and contract cleaning enquiries are flagged for priority follow-up.",
