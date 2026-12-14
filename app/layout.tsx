@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://whoza.ai'),
-  title: 'AI Receptionist for UK Trades | 24/7 | From £59 | Whoza.ai',
+  title: 'AI Receptionist for UK Trades | 24/7 | From £59 | whoza.ai',
   description: "Stop losing £12,000/year to missed calls. Whoza.ai's AI receptionist answers 24/7, captures leads, and grows your visibility. Start free.",
   // Keywords meta tag removed per SEO best practices — can be spam signal
   authors: [{ name: 'whoza.ai' }],
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     locale: 'en_GB',
     url: 'https://whoza.ai',
     siteName: 'Whoza.ai',
-    title: 'AI Receptionist for UK Trades | 24/7 | From £59 | Whoza.ai',
+    title: 'AI Receptionist for UK Trades | 24/7 | From £59 | whoza.ai',
     description: "Stop losing £12,000/year to missed calls. Whoza.ai's AI receptionist answers 24/7, captures leads, and grows your visibility. Start free.",
     images: [
       {
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Receptionist for UK Trades | 24/7 | From £59 | Whoza.ai',
+    title: 'AI Receptionist for UK Trades | 24/7 | From £59 | whoza.ai',
     description: "Stop losing £12,000/year to missed calls. Whoza.ai's AI receptionist answers 24/7, captures leads, and grows your visibility. Start free.",
     images: ['https://whoza.ai/og-image.webp'],
   },

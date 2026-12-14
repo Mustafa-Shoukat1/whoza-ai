@@ -10,20 +10,20 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://whoza.ai"),
-  title: "Whoza Pricing 2026: AI Call Answering from £59/month",
+  title: "whoza.ai Pricing 2026: AI Call Answering from £59/month",
   description: "Whoza pricing 2026: plans from £59/month. What's included in each tier, overage rates, and how the 7-day free trial works. No contract, cancel anytime.",
   openGraph: {
     type: "website",
     locale: "en_GB",
     url: "https://whoza.ai/pricing",
     siteName: "Whoza.ai",
-    title: "Whoza Pricing 2026: AI Call Answering from £59/month",
+    title: "whoza.ai Pricing 2026: AI Call Answering from £59/month",
     description: "Whoza pricing 2026: plans from £59/month. What's included in each tier, overage rates, and how the 7-day free trial works. No contract, cancel anytime.",
     images: [{ url: "https://whoza.ai/og-image.webp", width: 1200, height: 630, alt: "Whoza.ai Pricing" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Whoza Pricing 2026: AI Call Answering from £59/month",
+    title: "whoza.ai Pricing 2026: AI Call Answering from £59/month",
     description: "Whoza pricing 2026: plans from £59/month. What's included in each tier, overage rates, and how the 7-day free trial works. No contract, cancel anytime.",
     images: ["https://whoza.ai/og-image.webp"],
   },

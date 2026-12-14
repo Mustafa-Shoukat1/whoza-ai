@@ -7,7 +7,7 @@ import { WatchPageClient } from "./watch-page-client"
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://whoza.ai"),
-  title: "Watch Whoza in Action: 60-Second Demo",
+  title: "Watch whoza.ai in Action: 60-Second Demo",
   description: "Watch Katie capture a missed trade enquiry in 60 seconds. AI receptionist answers, qualifies, and delivers job details straight to WhatsApp. Free trial.",
   keywords: [
     "AI call answering demo",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "watch whoza",
   ],
   openGraph: {
-    title: "Watch Whoza in Action: 60-Second Demo",
+    title: "Watch whoza.ai in Action: 60-Second Demo",
     description:
       "See Katie capture a missed enquiry in under 60 seconds. The enquiry lands in WhatsApp. Claire requests the review. Rex shows what to improve.",
     url: "https://whoza.ai/watch",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "player",
-    title: "Watch Whoza in Action: 60-Second Demo",
+    title: "Watch whoza.ai in Action: 60-Second Demo",
     description:
       "See Katie capture a missed enquiry in under 60 seconds. Every unanswered call becomes a booked job.",
     images: ["https://whoza.ai/og-image.webp"],

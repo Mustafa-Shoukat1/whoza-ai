@@ -5,7 +5,7 @@ import { Footer } from "@/components/whoza/footer"
 import { ChevronRight, MessageSquareWarning } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Complaints Procedure | Whoza.ai",
+  title: "Complaints Procedure | whoza.ai",
   description: "How to make a complaint about WHOZA AI LTD. We aim to resolve issues within 5 business days. Contact us via email or WhatsApp.",
   alternates: {
     canonical: "https://whoza.ai/complaints",

@@ -7,7 +7,7 @@ import { ArrowRight, Check, X, MessageCircle, PoundSterling, Clock, Shield, Star
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://whoza.ai"),
-  title: "Whoza.ai vs Clara AI: Comparison (2026)",
+  title: "whoza.ai vs Clara AI: Comparison (2026)",
   description: "Honest comparison of whoza.ai and Clara AI for UK trades. Price, features, WhatsApp delivery, and setup time compared. See which AI call handler wins.",
   keywords: [
     "whoza.ai vs Clara",
@@ -20,13 +20,13 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://whoza.ai/whoza-vs-clara",
     siteName: "Whoza.ai",
-    title: "Whoza.ai vs Clara AI: Honest Comparison for UK Trades",
+    title: "whoza.ai vs Clara AI: Honest Comparison for UK Trades",
     description: "Comparison of whoza.ai and Clara AI. Price, features, and setup time compared.",
     images: [{ url: "https://whoza.ai/og-image.webp", width: 1200, height: 630, alt: "Whoza.ai vs Clara AI comparison" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Whoza.ai vs Clara AI: Honest Comparison for UK Trades",
+    title: "whoza.ai vs Clara AI: Honest Comparison for UK Trades",
     description: "Comparison of whoza.ai and Clara AI. Price, features, and setup time compared.",
     images: ["https://whoza.ai/og-image.webp"],
   },

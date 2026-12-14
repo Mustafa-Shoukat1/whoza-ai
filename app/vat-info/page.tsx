@@ -5,7 +5,7 @@ import { Footer } from "@/components/whoza/footer"
 import { Receipt, CheckCircle } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Pricing Information | Whoza.ai",
+  title: "Pricing Information | whoza.ai",
   description: "Simple, transparent pricing for whoza.ai. No hidden fees, no setup costs, no VAT to add. The price you see is the price you pay.",
   alternates: {
     canonical: "https://whoza.ai/vat-info",

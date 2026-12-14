@@ -5,7 +5,7 @@ import { Footer } from "@/components/whoza/footer"
 import { ChevronRight, ShieldCheck } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Modern Slavery Statement | Whoza.ai",
+  title: "Modern Slavery Statement | whoza.ai",
   description: "WHOZA AI LTD modern slavery statement. We have a zero-tolerance approach to modern slavery and human trafficking in our business and supply chains.",
   alternates: {
     canonical: "https://whoza.ai/modern-slavery",

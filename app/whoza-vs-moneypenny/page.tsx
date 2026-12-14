@@ -7,7 +7,7 @@ import { FAQPageSchema } from "@/components/whoza/faqpage-schema"
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://whoza.ai"),
-  title: "Whoza.ai vs Moneypenny: £59 vs £150+ (2026)",
+  title: "whoza.ai vs Moneypenny: £59 vs £150+ (2026)",
   description: "AI vs human receptionist: honest cost comparison for UK tradespeople. whoza.ai at £59/month vs Moneypenny from £150/month. See which suits your trade.",
   keywords: [
     "whoza.ai vs Moneypenny",
@@ -20,13 +20,13 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://whoza.ai/whoza-vs-moneypenny",
     siteName: "Whoza.ai",
-    title: "Whoza.ai vs Moneypenny: £59 vs £150+ for Trade Call Answering",
+    title: "whoza.ai vs Moneypenny: £59 vs £150+ for Trade Call Answering",
     description: "AI vs human receptionist: honest cost and feature comparison for UK tradespeople.",
     images: [{ url: "https://whoza.ai/og-image.webp", width: 1200, height: 630, alt: "Whoza.ai vs Moneypenny comparison" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Whoza.ai vs Moneypenny: £59 vs £150+ for Trade Call Answering",
+    title: "whoza.ai vs Moneypenny: £59 vs £150+ for Trade Call Answering",
     description: "AI vs human receptionist: honest cost and feature comparison for UK tradespeople.",
     images: ["https://whoza.ai/og-image.webp"],
   },

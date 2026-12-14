@@ -7,7 +7,7 @@ import { Settings, Phone, MessageSquare, BarChart3, Shield, RefreshCw } from "lu
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "How Katie Works: AI Call Answering | whoza.ai",
+  title: "How Katie Works: whoza.ai's AI Receptionist",
   description: "Discover how whoza.ai's AI voice agent Katie answers calls, qualifies leads and books jobs for UK tradespeople. 30-minute setup, 24/7 coverage. Plans from £59.",
   alternates: {
     canonical: "https://whoza.ai/how-it-works",
@@ -179,7 +179,7 @@ export default function HowItWorksPage() {
           </div>
           <h1 className="text-4xl font-bold mb-4">How whoza.ai Works</h1>
           <p className="text-[var(--v2-body)] text-lg max-w-2xl">
-            From the first ring to the booked job, here's how Katie becomes your AI revenue team in five simple steps.
+            Katie is whoza.ai's AI receptionist. From the first ring to the job on your WhatsApp, here's how she works in five simple steps.
           </p>
         </div>
 

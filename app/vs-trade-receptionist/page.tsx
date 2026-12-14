@@ -33,20 +33,20 @@ export const revalidate = 3600
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://whoza.ai"),
-  title: "Whoza.ai vs Trade Receptionist | UK Trades",
+  title: "whoza.ai vs Trade Receptionist | UK Trades",
   description: "Compare whoza.ai vs Trade Receptionist for UK trades. AI answers calls 24/7 from £59/month. Pricing, features, and setup time compared.",
   openGraph: {
     type: "website",
     locale: "en_GB",
     url: "https://whoza.ai/vs-trade-receptionist",
     siteName: "Whoza.ai",
-    title: "Whoza.ai vs Trade Receptionist: Which is Better for UK Trades?",
+    title: "whoza.ai vs Trade Receptionist: Which is Better for UK Trades?",
     description: "Compare whoza.ai and Trade Receptionist for UK tradespeople. Honest comparison of pricing, setup, and features.",
     images: [{ url: "https://whoza.ai/og-image.webp", width: 1200, height: 630, alt: "Whoza.ai vs Trade Receptionist comparison" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Whoza.ai vs Trade Receptionist: Which is Better for UK Trades?",
+    title: "whoza.ai vs Trade Receptionist: Which is Better for UK Trades?",
     description: "Compare whoza.ai and Trade Receptionist for UK tradespeople. Honest comparison of pricing, setup, and features.",
     images: ["https://whoza.ai/og-image.webp"],
   },

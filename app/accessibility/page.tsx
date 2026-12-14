@@ -5,7 +5,7 @@ import { Footer } from "@/components/whoza/footer"
 import { ChevronRight, Accessibility, CheckCircle2 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Accessibility Statement | Whoza.ai",
+  title: "Accessibility Statement | whoza.ai",
   description: "WHOZA AI LTD accessibility statement. We are committed to making whoza.ai usable for everyone, including people with disabilities. WCAG 2.2 AA compliant.",
   alternates: {
     canonical: "https://whoza.ai/accessibility",

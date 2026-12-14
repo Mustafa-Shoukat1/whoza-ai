@@ -7,7 +7,7 @@ import { FAQPageSchema } from "@/components/whoza/faqpage-schema"
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://whoza.ai"),
-  title: "Whoza.ai vs Team-Connect: AI vs Budget (2026)",
+  title: "whoza.ai vs Team-Connect: AI vs Budget (2026)",
   description: "Honest comparison of whoza.ai (£59 to £399) vs Team-Connect (£9.99 to £199.99) for UK trades. Features, reliability, and value analysed head-to-head.",
   keywords: [
     "whoza.ai vs Team-Connect",
@@ -20,13 +20,13 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://whoza.ai/whoza-vs-team-connect",
     siteName: "Whoza.ai",
-    title: "Whoza.ai vs Team-Connect: AI Call Handler vs Budget Answering",
+    title: "whoza.ai vs Team-Connect: AI Call Handler vs Budget Answering",
     description: "Honest comparison of whoza.ai and Team-Connect for UK tradespeople.",
     images: [{ url: "https://whoza.ai/og-image.webp", width: 1200, height: 630, alt: "Whoza.ai vs Team-Connect comparison" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Whoza.ai vs Team-Connect: AI Call Handler vs Budget Answering",
+    title: "whoza.ai vs Team-Connect: AI Call Handler vs Budget Answering",
     description: "Honest comparison of whoza.ai and Team-Connect for UK tradespeople.",
     images: ["https://whoza.ai/og-image.webp"],
   },
