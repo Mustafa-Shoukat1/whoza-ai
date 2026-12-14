@@ -391,8 +391,8 @@ export default function ForRooferLondonPage() {
               {[
                 { icon: Shield, label: "GDPR Compliant", sub: "UK data centres" },
                 { icon: Clock, label: "24/7 Coverage", sub: "Including bank holidays" },
-                { icon: PoundSterling, label: "£1.2M+ Revenue", sub: "Recovered for trades" },
-                { icon: Star, label: "4.9/5 Rating", sub: "From verified users" },
+                { icon: PoundSterling, label: "From £59/month", sub: "7-day free trial" },
+                { icon: Star, label: "Built in Scotland", sub: "Company SC874716" },
               ].map((item, idx) => {
                 const Icon = item.icon
                 return (

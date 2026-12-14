@@ -1,6 +1,6 @@
 "use client"
 
-import { CheckCircle2, Star } from "lucide-react"
+import { CheckCircle2 } from "lucide-react"
 import { CtaBand } from "@/components/whoza/cta-band"
 
 /* The closing call to action on the homepage, pricing, trade and city pages,
@@ -28,10 +28,6 @@ export function FinalCTA() {
             7-day free trial on Starter: 100 minutes + 10 jobs included. Cancel anytime.
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[14px] text-[var(--v2-muted)]">
-            <span className="flex items-center gap-1.5 font-semibold text-[var(--v2-ink)]">
-              <Star className="h-4 w-4 fill-[#f5b301] text-[#f5b301]" aria-hidden="true" />
-              4.9/5 average rating from verified users
-            </span>
             {["Installed in 30 minutes", "Runs in the background", "Always working for you"].map((point) => (
               <span key={point} className="flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-[var(--v2-green)]" aria-hidden="true" />
