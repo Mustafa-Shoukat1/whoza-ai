@@ -49,41 +49,74 @@
 - [Leeds](https://whoza.ai/leeds)
 - [Liverpool](https://whoza.ai/liverpool)
 
+## Trade + City Pages
+
+- [Builders in Birmingham](https://whoza.ai/for-builders-birmingham)
+- [Builders in Edinburgh](https://whoza.ai/for-builders-edinburgh)
+- [Builders in Glasgow](https://whoza.ai/for-builders-glasgow)
+- [Builders in London](https://whoza.ai/for-builders-london)
+- [Builders in Manchester](https://whoza.ai/for-builders-manchester)
+- [Electricians in Birmingham](https://whoza.ai/for-electricians-birmingham)
+- [Electricians in Edinburgh](https://whoza.ai/for-electricians-edinburgh)
+- [Electricians in Glasgow](https://whoza.ai/for-electricians-glasgow)
+- [Electricians in London](https://whoza.ai/for-electricians-london)
+- [Electricians in Manchester](https://whoza.ai/for-electricians-manchester)
+- [Gas Engineers in Edinburgh](https://whoza.ai/for-gas-engineers-edinburgh)
+- [Gas Engineers in Glasgow](https://whoza.ai/for-gas-engineers-glasgow)
+- [Gas Engineers in London](https://whoza.ai/for-gas-engineers-london)
+- [Heating Engineers in Edinburgh](https://whoza.ai/for-heating-engineers-edinburgh)
+- [Heating Engineers in Glasgow](https://whoza.ai/for-heating-engineers-glasgow)
+- [Heating Engineers in London](https://whoza.ai/for-heating-engineers-london)
+- [Heating Engineers in Manchester](https://whoza.ai/for-heating-engineers-manchester)
+- [Plumbers in Birmingham](https://whoza.ai/for-plumbers-birmingham)
+- [Plumbers in Edinburgh](https://whoza.ai/for-plumbers-edinburgh)
+- [Plumbers in Glasgow](https://whoza.ai/for-plumbers-glasgow)
+- [Plumbers in London](https://whoza.ai/for-plumbers-london)
+- [Plumbers in Manchester](https://whoza.ai/for-plumbers-manchester)
+- [Roofers in Edinburgh](https://whoza.ai/for-roofers-edinburgh)
+- [Roofers in Glasgow](https://whoza.ai/for-roofers-glasgow)
+- [Roofers in London](https://whoza.ai/for-roofers-london)
+
 ## Key Blog Articles
 
-- [How Much Do Missed Calls Cost UK Trades?](https://whoza.ai/blog/how-much-do-missed-calls-cost-uk-trades)
-- [AI Receptionist vs Human: Cost Guide 2026](https://whoza.ai/blog/ai-receptionist-vs-human-cost-guide-2026)
 - [AI Call Answering for UK Tradespeople: The Definitive 2026 Guide](https://whoza.ai/blog/ai-call-answering-uk-tradespeople-definitive-guide-2026)
-- [Local SEO for Trades: Complete Guide](https://whoza.ai/blog/local-seo-trades-complete-guide)
+- [Virtual Receptionist Cost UK 2026: 7 Providers Compared](https://whoza.ai/blog/ai-call-answering-pricing-guide-uk-2026)
+- [24/7 Call Answering for Emergency Trades](https://whoza.ai/blog/24-7-call-answering-emergency-trades)
+- [AI Visibility: Why Most UK Trades Are Invisible to ChatGPT](https://whoza.ai/blog/ai-search-for-uk-trades)
 - [How to Get More Google Reviews](https://whoza.ai/blog/how-to-get-more-google-reviews-trades)
 - [How to Grow Your Trade Business](https://whoza.ai/blog/how-to-grow-trade-business-uk-guide)
-- [Best AI Call Handler for UK Trades](https://whoza.ai/best-ai-call-handler-uk-trades)
-- [AI Call Answering Pricing Guide](https://whoza.ai/blog/ai-call-answering-pricing-guide-uk-2026)
+- [Why UK Trades Need AI Built in Scotland](https://whoza.ai/blog/why-uk-trades-need-ai-built-in-scotland)
 
 ## Research
 
+- [The Missed Call Index](https://whoza.ai/research/missed-call-index) - UK trades missed-call research, updated each quarter
+- [Missed Call Index Q3 2026](https://whoza.ai/research/missed-call-index/q3-2026) - A third of UK small-business calls go unanswered. £2.3bn of trades revenue at risk.
 - [Can an AI Voice Agent Tell a Blocked Drain from a Gas Leak?](https://whoza.ai/research/emergency-triage-safety-ai-voice-agents-2026) - Emergency triage safety for AI voice agents (July 2026)
-- [The True Cost of Missed Calls](https://whoza.ai/research/the-true-cost-of-missed-calls-2026) - Data-driven analysis of lost revenue
 - [AEO & AI Search Optimisation](https://whoza.ai/research/aeo-ai-search-optimisation-2026) - How tradespeople get found in AI search
 - [AI Voice Agents for UK Trades](https://whoza.ai/research/ai-voice-agents-uk-trades-2026) - Market overview
 - [Caller Experience Revolution](https://whoza.ai/research/caller-experience-revolution-ai-voice-agents-2026) - What customers expect from AI phone agents
 - [Voice Agent Technology State of the Art](https://whoza.ai/research/voice-agent-technology-state-of-art-2026) - Technical capabilities
-- [Missed Call Index Q3 2026](https://whoza.ai/research/missed-call-index-q3-2026) - A third of UK small-business calls go unanswered. £2.3bn of trades revenue at risk.
 - [Evidence Base & Data Sources](https://whoza.ai/data) - Every statistic we use and its source. Verified, descriptive, or unverified — we show our working.
 
 ## Comparison Pages
 
+- [Best AI Call Handler for UK Trades](https://whoza.ai/best-ai-call-handler-uk-trades)
+- [AI Receptionist vs Virtual Receptionist](https://whoza.ai/ai-vs-virtual-receptionist)
 - [vs Moneypenny](https://whoza.ai/whoza-vs-moneypenny)
 - [vs Clara](https://whoza.ai/whoza-vs-clara)
 - [vs Team Connect](https://whoza.ai/whoza-vs-team-connect)
 - [vs ARROW](https://whoza.ai/whoza-vs-arrow)
-- [vs IONOS](https://whoza.ai/whoza-vs-ionos)
 - [vs Trade Receptionist](https://whoza.ai/vs-trade-receptionist)
+
+## Press
+
+- [Press Centre](https://whoza.ai/press) - Company facts, coverage and media contact
+- [UK AI Voice Accents](https://whoza.ai/accents) - Scottish, English, Welsh and Irish voices
 
 ## Optional
 
-- [Sample AI Call](https://whoza.ai/sample-call)
-- [Lost Jobs Calculator](https://whoza.ai/tools/lost-jobs-calculator)
+- [Missed Call Cost Calculator](https://whoza.ai/missed-calls-cost-calculator)
+- [Google Business Profile Checklist for UK Trades](https://whoza.ai/resources/google-business-profile-checklist-trades)
 - [Accessibility](https://whoza.ai/accessibility)
 - [Privacy Policy](https://whoza.ai/privacy)
 - [Terms of Service](https://whoza.ai/terms)
@@ -92,5 +125,5 @@
 ---
 
 **Full documentation:** [llms-full.txt](https://whoza.ai/llms-full.txt)
-**Last updated:** 2026-08-23
+**Last updated:** 2026-12-14
 **Company:** WHOZA AI LTD, registered in Perth, Scotland · operating from Tomintoul, AB37 9HA

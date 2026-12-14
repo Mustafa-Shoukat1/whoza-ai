@@ -7,9 +7,9 @@ import { APP_SIGNUP_URL } from "@/lib/signup"
 import { ArrowRight, Phone } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Start Your Free Trial | Whoza",
+  title: "Start Your 7-Day Free Trial: AI Call Answering | whoza.ai",
   description:
-    "Sign up for Whoza, the AI phone receptionist for UK trades. Katie answers every call 24/7 and books real jobs to your WhatsApp. 7-day free trial, no.",
+    "Sign up for Whoza, the AI phone receptionist for UK trades. Katie answers every call 24/7 and books real jobs to your WhatsApp. 7-day free trial, no card.",
   alternates: {
     canonical: "https://whoza.ai/signup",
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://whoza.ai/signup",
     siteName: "Whoza.ai",
-    title: "Start Your Free Trial | Whoza",
+    title: "Start Your 7-Day Free Trial: AI Call Answering | whoza.ai",
     description:
       "Sign up for Whoza, the AI phone receptionist for UK trades. Katie answers every call 24/7 and books real jobs to your WhatsApp. 7-day free trial, no card, live in 30 minutes.",
     images: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Start Your Free Trial | Whoza",
+    title: "Start Your 7-Day Free Trial: AI Call Answering | whoza.ai",
     description:
       "Sign up for Whoza, the AI phone receptionist for UK trades. Katie answers every call 24/7 and books real jobs to your WhatsApp. 7-day free trial, no card, live in 30 minutes.",
     images: ["https://whoza.ai/og-image.webp"],

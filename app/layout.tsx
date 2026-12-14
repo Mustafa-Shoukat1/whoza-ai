@@ -70,12 +70,9 @@ export const metadata: Metadata = {
     google: 'HcL1Z5FshVtABkMZHyWoQMPp9Qyd7raEUoWi3_15S3U',
     // bing: handled via raw <meta> tag in <head> — Next.js metadata.verification.bing doesn't render msvalidate.01
   },
-  other: {
-    'geo.region': 'GB',
-    'geo.placename': 'Tomintoul, Scotland',
-    'geo.position': '57.254141;-3.38239',
-    'ICBM': '57.254141, -3.38239',
-  },
+  // No site-wide geo.* / ICBM tags. They used to carry Tomintoul's coordinates on every page,
+  // London trade pages included, which contradicted the city pages. The 8 city hubs
+  // (app/[location]/page.tsx) still set their own city's geo tags.
 }
 
 export default function RootLayout({

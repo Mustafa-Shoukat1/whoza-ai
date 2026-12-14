@@ -48,6 +48,8 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
+  "@id": "https://whoza.ai/blog/ai-call-answering-uk-tradespeople-definitive-guide-2026#article",
+  "image": "https://whoza.ai/og-image.webp",
   "headline": "AI Call Answering for UK Trades: The Complete 2026 Guide",
   "description": "Everything UK tradespeople need to know about AI call answering. How it works, pricing, setup, and which trades benefit most.",
   "author": {
@@ -1348,26 +1350,6 @@ export default function AICallAnsweringGuidePage() {
         </main>
 
         
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BlogPosting",
-            "headline": "AI Call Answering UK Tradespeople Definitive Guide 2026",
-            "description": "Definitive guide to AI call answering for UK tradespeople.",
-            "image": "https://whoza.ai/og-image.webp",
-            "datePublished": "2026-06-20",
-            "dateModified": "2026-06-20",
-            "author": { "@type": "Organization", "name": "whoza.ai", "url": "https://whoza.ai" },
-            "publisher": { "@type": "Organization", "name": "whoza.ai", "url": "https://whoza.ai" },
-            "speakable": {
-              "@type": "SpeakableSpecification",
-              "cssSelector": [".post-intro", ".key-statistics"]
-            }
-          })
-        }}
-      />
 <Footer hideCta />
       </div>
     </>

@@ -48,6 +48,8 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
+  "@id": "https://whoza.ai/blog/ai-call-answering-pricing-guide-uk-2026#article",
+  "image": "https://whoza.ai/og-image.webp",
   "headline": "Virtual Receptionist Cost UK: 7 Providers Compared (2026)",
   "description": "Virtual receptionist cost UK 2026: 7 providers compared with real monthly prices, hidden fees, pricing models and trade-by-trade break-even maths.",
   "author": {
@@ -1280,26 +1282,6 @@ export default function PricingGuidePage() {
         </main>
 
         
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BlogPosting",
-            "headline": "AI Call Answering Pricing Guide UK 2026",
-            "description": "Pricing guide for AI call answering services in the UK.",
-            "image": "https://whoza.ai/og-image.webp",
-            "datePublished": "2026-06-20",
-            "dateModified": "2026-10-24",
-            "author": { "@type": "Organization", "name": "whoza.ai", "url": "https://whoza.ai" },
-            "publisher": { "@type": "Organization", "name": "whoza.ai", "url": "https://whoza.ai" },
-            "speakable": {
-              "@type": "SpeakableSpecification",
-              "cssSelector": [".post-intro", ".key-statistics"]
-            }
-          })
-        }}
-      />
 <Footer hideCta />
       </div>
     </>

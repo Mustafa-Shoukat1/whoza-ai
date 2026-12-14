@@ -8,12 +8,12 @@ import { Star, Quote, Newspaper, TrendingUp, PhoneOff, Building2, Calendar, Mail
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://whoza.ai"),
-  title: "Press Centre | whoza.ai",
+  title: "Press & Media: AI Call Answering for UK Trades | whoza.ai",
   description: "Media resources, press releases for whoza.ai, the AI call answering platform for UK tradespeople. Incorporated " + COMPANY.incorporatedOnDisplay + ". Company: " + COMPANY.companyNumber + ".",
   alternates: { canonical: "https://whoza.ai/press" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Press Centre | whoza.ai",
+    title: "Press & Media: AI Call Answering for UK Trades | whoza.ai",
     description: "Media resources, press releases, and company information for whoza.ai, the AI call answering platform for UK tradespeople.",
     url: "https://whoza.ai/press",
     type: "website",
@@ -262,7 +262,7 @@ export default function PressPage() {
               __html: JSON.stringify({
                 "@context": "https://schema.org",
                 "@type": "NewsArticle",
-                "headline": "Press Centre | whoza.ai",
+                "headline": "Press & Media: AI Call Answering for UK Trades | whoza.ai",
                 "description": "Media resources and company information for whoza.ai.",
                 "image": "https://whoza.ai/og-image.webp",
                 "author": {

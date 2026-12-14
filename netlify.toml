@@ -143,7 +143,7 @@
 
 [[redirects]]
   from = "/blog/local-seo-trades-complete-guide"
-  to = "/for-plumbers"
+  to = "/resources/google-business-profile-checklist-trades"
   status = 301
 
 [[redirects]]
@@ -260,133 +260,133 @@
 # Removing/re-slugging a post requires a redirect entry in the same commit.
 [[redirects]]
   from = "/blog/what-is-ai-visibility-and-why-does-it-matter-for-your-trade-business"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/what-is-ai-visibility-uk-tradespeople-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/how-uk-tradespeople-get-found-ai-search-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/why-bing-matters-for-ai-search-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/why-bing-matters-for-ai-search-the-perplexity-connection"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/best-practices-tradespeople-london-local-ai-visibility-guide"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/ai-search-optimization-beginners-guide-get-found-chatgpt-perplexity-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/the-ultimate-guide-to-ai-search-optimization-for-tradespeople"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/top-10-ai-visibility-strategies-uk-tradespeople-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/manchester-vs-birmingham-local-seo-strategies-2026"
-  to = "/for-plumbers"
+  to = "/resources/google-business-profile-checklist-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/how-ai-search-engines-choose-which-local-businesses-to-recommend"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/how-ai-search-engines-rank-local-tradespeople-aeo-geo-guide-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/how-ai-search-engines-choose-plumber-recommendation-manchester"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/how-uk-tradespeople-can-get-recommended-by-chatgpt-in-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/electricians-guide-to-google-ai-overviews-how-to-get-featured"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/electricians-guide"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/electricians-guide-to-google-ai-overviews-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/how-uk-tradespeople-can-get-found-on-chatgpt-and-ai-search-in-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/ai-visibility-for-london-tradespeople-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/ai-visibility-manchester-trades-2026-guide"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/google-ai-overviews-stealing-clicks-guide-uk-tradespeople"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/why-your-business-isnt-showing-up-in-google-answers-and-how-to-fix-it"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
@@ -578,13 +578,13 @@
 
 [[redirects]]
   from = "/blog/how-plumbers-can-get-found-in-chatgpt-2026"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/how-plumbers-can-get-found-in-chatgpt-a-step-by-step-guide"
-  to = "/for-plumbers"
+  to = "/blog/ai-search-for-uk-trades"
   status = 301
   force = true
 

@@ -78,7 +78,7 @@ _Last updated: 2026-07-29_
 ## Research Papers
 
 - **Can an AI Voice Agent Tell a Blocked Drain from a Gas Leak?** (July 2026) — Emergency triage safety, hard handoff rules, and real-world risk assessment for AI voice agents in UK trade businesses. URL: https://whoza.ai/research/emergency-triage-safety-ai-voice-agents-2026
-- **The True Cost of Missed Calls** (2026) — Data-driven analysis showing UK tradespeople lose £15,000-£30,000/year to missed calls. URL: https://whoza.ai/research/the-true-cost-of-missed-calls-2026
+- **The Missed Call Index** (quarterly) — UK trades missed-call research. Q3 2026: a third of UK small-business calls go unanswered, with £2.3bn of trades revenue at risk. URL: https://whoza.ai/research/missed-call-index
 - **AEO & AI Search Optimisation** (2026) — How AI search engines find and recommend trade businesses. URL: https://whoza.ai/research/aeo-ai-search-optimisation-2026
 - **AI Voice Agents for UK Trades** (2026) — Market overview and adoption data. URL: https://whoza.ai/research/ai-voice-agents-uk-trades-2026
 - **Caller Experience Revolution** (2026) — What customers expect from AI phone agents. URL: https://whoza.ai/research/caller-experience-revolution-ai-voice-agents-2026
@@ -114,6 +114,6 @@ ContactPoint: customer support, email support@whoza.ai, available 24/7
 ## Optional Pages
 
 - Trust & Security: https://whoza.ai/trust
-- Sample AI Call Demo: https://whoza.ai/sample-call
-- Lost Jobs Calculator: https://whoza.ai/tools/lost-jobs-calculator
+- How It Works: https://whoza.ai/how-it-works
+- Missed Call Cost Calculator: https://whoza.ai/missed-calls-cost-calculator
 - Quote Generator: https://whoza.ai/tools/quote-generator
