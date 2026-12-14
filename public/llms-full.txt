@@ -1,79 +1,63 @@
 # Whoza.ai — Full Documentation
 
-> AI call answering service built in Scotland for UK tradespeople. Katie — an AI voice agent — answers business calls 24/7, qualifies leads, books jobs, and sends instant WhatsApp alerts. Plans from £59/month. 7-day free trial. ICO-registered, UK GDPR compliant, SOC 2 Type II certified. 4.9/5 from 47 verified reviews.
+> AI call answering service built in Scotland for UK tradespeople. Katie, whoza.ai's AI receptionist, answers the calls you can't get to, 24/7, works out what the job is and how urgent it is, and sends it to your WhatsApp as a job card. Reply ACCEPT, DECLINE or CALLBACK and the customer is told what happens. Plans from £59/month. 7-day free trial. ICO-registered (ZC077271).
 
-Company: WHOZA AI LTD, 6 Atholl Crescent, Perth, Scotland PH1 5JN. Founded 2025 by Dru McPherson. 5-10 employees. Serves UK tradespeople in England, Scotland, Wales and Northern Ireland.
+Company: WHOZA AI LTD, a Scottish company (Companies House SC874716). Registered office: 6 Atholl Crescent, Perth PH1 5JN. Office: 97 Main Street, Tomintoul AB37 9HA. Founded by Dru McPherson. Serves UK tradespeople in England, Scotland, Wales and Northern Ireland. UK only: every job needs a UK postcode.
 
 ## How the Service Works
 
-Katie is an AI voice agent that answers incoming calls for trade businesses. The process works as follows:
+Katie is the default name of whoza.ai's AI receptionist. The tradesperson can rename her.
 
-1. **Connect your number** — Forward your existing business phone to whoza.ai (takes 30 seconds). No new number needed.
-2. **Record your greeting** — Record a custom greeting in your own voice, or use the UK-accented default. The greeting includes your business name and a professional welcome message.
-3. **Set your calendar** — Connect Google Calendar or Microsoft Outlook. Katie checks real-time availability before offering appointment slots to callers.
-4. **Go live** — Katie answers calls 24/7. When a customer calls, Katie: answers with your custom greeting, asks qualifying questions (job type, urgency, location), checks your calendar for availability, offers appointment slots, captures the caller's name, phone number, and job details, sends a structured WhatsApp message to you within 3-5 seconds.
+1. **Keep your number** — Divert your existing business number to the number whoza.ai gives you. A two-part live test checks the divert really works before you rely on it.
+2. **Choose a voice and add your details** — Pick a UK-accent voice. Add your hours, services, service area and FAQs, and upload a price list or brochure (PDF or text).
+3. **Go live** — When you can't answer, Katie does. She asks what the job is, where it is (postcode) and how urgent it is, then sends you a WhatsApp job card.
+4. **Reply with one word** — **ACCEPT** takes the job, **DECLINE** passes, **CALLBACK** asks for more information. The customer is told the outcome automatically, by WhatsApp or text.
 
 **What the tradesperson receives on WhatsApp:**
-- Caller name and phone number
-- Job type and description
-- Urgency level (emergency / this week / non-urgent)
-- Location/postcode
-- Suggested appointment slots based on calendar availability
-- One-tap options to: call back, text back, confirm booking, or mark as non-urgent
+- Customer name and phone number (and email if given)
+- Job address and description
+- An urgency flag (red, amber or green)
+- A reference, so several waiting jobs can be answered with `ACCEPT <reference>`
+
+**If you don't reply:**
+- The card is sent again on WhatsApp after 30 minutes
+- A text message follows after 1 hour (it can be answered with the same words)
+- After 24 hours with no reply the job is closed and the customer is told nobody was available
+- Emergency jobs also send an urgent text to you and a backup contact at the same time
 
 **What the caller experiences:**
-- Professional UK-accented voice answering in the business name
-- Natural conversation (not robotic)
-- Clear questions about their needs
-- Immediate appointment slot suggestions
-- Confirmation that their details have been sent to the tradesperson
+- A UK-accent voice answering in the business's name
+- Clear questions about the job, the address and the urgency
+- A transfer to the tradesperson for genuine emergencies or when they ask for a person
+- A message telling them whether the job was taken
+
+Calls are not recorded. whoza.ai keeps a written transcript of each call, searchable in the dashboard.
 
 ## Pricing Plans
 
-| Plan | Price | Features |
-|------|-------|----------|
-| Starter | £59/month | 50 calls/month, WhatsApp delivery, basic greeting, 9am-5pm answering |
-| Growth | £125/month | Unlimited calls, WhatsApp delivery, custom greeting, 24/7 answering, calendar integration |
-| Pro | £230/month | Everything in Growth plus: priority support, call recording, CRM integration, custom questions |
-| Scale | £399/month | Everything in Pro plus: multiple numbers, team accounts, analytics dashboard, dedicated account manager |
+| Plan | Price | Call minutes / month | Booked jobs / month | Each extra job |
+|------|-------|----------------------|---------------------|----------------|
+| Starter | £59/month | 100 | 10 | £4.50 |
+| Growth | £125/month | 300 | 20 | £3.25 |
+| Pro | £230/month | 700 | 40 | £2.75 |
 
-All plans include: 7-day free trial (no credit card), 30-day money-back guarantee, unlimited WhatsApp messages, UK-based support, and free setup assistance.
+- **Extra minutes:** £0.26 a minute, or a 100-minute bundle for £20 that never expires.
+- **Free trial:** 7 days, capped at 10 qualified leads and 100 minutes.
+- **No setup fee.** Card payment through Stripe; whoza.ai never sees card details.
 
-## Core Features
-
-- **24/7 answering** — Nights, weekends, bank holidays. Never miss a call.
-- **WhatsApp delivery** — Instant structured messages with caller details. Tap to call back, text, or book.
-- **Calendar integration** — Real-time availability checking against Google Calendar or Outlook.
-- **Custom greeting** — Record your own voice or use the professional UK-accented default.
-- **Lead qualification** — Katie asks job-type, urgency, and location questions to prioritise leads.
-- **Call recording** — Available on Pro and Scale plans. Listen back to calls for quality assurance.
-- **CRM integration** — Connect to popular trade CRMs (Pro/Scale plans).
-- **No new number needed** — Forward your existing business phone.
-- **30-second setup** — Phone forwarding takes 30 seconds. Full setup in 30 minutes.
+**Starter** — AI call answering 24/7, urgency flags, UK voices, call transcripts, spam filtering, WhatsApp job cards with ACCEPT / DECLINE / CALLBACK, SMS backup, live transfer, keep your number, dashboard.
+**Growth** — everything in Starter, plus downloadable call logs, a weekly summary email, your own wording on WhatsApp messages, out-of-hours tagging, weekly AI-visibility insights (Rex) and a Zapier / Make webhook.
+**Pro** — everything in Growth, plus an advanced analytics dashboard, team notifications and routing, follow-up messages to customers and outbound callback campaigns.
 
 ## Service Areas
 
-Katie is optimised for the following UK trade categories with industry-specific question scripts:
+Katie is set up for the following UK trade categories:
 
 **Emergency trades** (24/7 critical): Plumbers (burst pipes, boiler breakdowns), Electricians (emergency callouts), Gas Engineers (carbon monoxide, gas leaks), Locksmiths (lockouts, break-ins), Heating Engineers (no heating/hot water emergencies), Drainage Engineers (floods, sewage backups).
 
 **Planned trades**: Builders (extensions, renovations, new builds), Roofers (repairs, replacements, guttering), Carpenters (bespoke furniture, kitchens, renovations), Painters & Decorators (interior, exterior, commercial), Cleaners (domestic, commercial, end-of-tenancy), Handymen (general repairs, maintenance), Landscapers (design, maintenance, patios, decking), Plasterers (skimming, rendering, dry lining), Tilers (bathrooms, kitchens, floors, commercial), Joiners (bespoke joinery, staircases, kitchens), Pest Control (rodents, insects, commercial contracts).
 
-**Cities served**: Birmingham, Bristol, Edinburgh, Glasgow, Leeds, Liverpool, London, Manchester — plus full nationwide coverage via phone forwarding.
-
-## UGC Customer Stories
-
-**Gary the Plumber** (Manchester): "I was missing 5 emergency calls a week. In the first month with whoza.ai, Katie captured 47 calls. I recovered £6,800 in lost revenue. The WhatsApp messages come through so fast I can call back within 2 minutes."
-
-**Dave the Electrician** (Leeds): "3 emergency callouts a day were going to voicemail. whoza.ai fixed it in 30 minutes. £4,200 recovered in 3 weeks. Best business decision I've made this year."
-
-**Sarah the Locksmith** (Birmingham): "3am lockout calls were going to voicemail. Katie captures every one now. I don't even hear the phone ring — just the WhatsApp ping with the customer's details."
-
-**Charlie the Heating Engineer** (Glasgow): "Lost £12,000 in one winter to missed boiler calls. Katie's winter diary showed 47 missed calls in 4 weeks. AI answering recovered £8,400 in the following month."
-
-**Tom the Roofer** (Bristol): "Lost an £8,000 roof job because I was up a ladder and missed the call. Never happens now. Katie answers while I'm working at height."
-
-_Last updated: 2026-07-29_
+**Cities with their own pages**: Birmingham, Bristol, Edinburgh, Glasgow, Leeds, Liverpool, London, Manchester. The service works anywhere in the UK.
 
 ## Research Papers
 
@@ -83,33 +67,25 @@ _Last updated: 2026-07-29_
 - **AI Voice Agents for UK Trades** (2026) — Market overview and adoption data. URL: https://whoza.ai/research/ai-voice-agents-uk-trades-2026
 - **Caller Experience Revolution** (2026) — What customers expect from AI phone agents. URL: https://whoza.ai/research/caller-experience-revolution-ai-voice-agents-2026
 - **Voice Agent Technology State of the Art** (2026) — Technical capabilities and limitations. URL: https://whoza.ai/research/voice-agent-technology-state-of-art-2026
+- **Evidence Base & Data Sources** — Every statistic we use and its source. URL: https://whoza.ai/data
 
-## Technical Information
+## Company Information
 
-- **Company**: WHOZA AI LTD
-- **Registration**: ICO number ZC077271
-- **Address**: 6 Atholl Crescent, Perth, Scotland PH1 5JN
+- **Company**: WHOZA AI LTD (Companies House SC874716)
+- **ICO registration**: ZC077271
+- **Registered office**: 6 Atholl Crescent, Perth, Scotland PH1 5JN
+- **Office**: 97 Main Street, Tomintoul, Scotland AB37 9HA
 - **Email**: support@whoza.ai
 - **Phone**: +44 7463 141750
 - **Founder**: Dru McPherson
-- **Founded**: 2025
-- **Employees**: 5-10
-- **Certifications**: ICO-registered, UK GDPR compliant, SOC 2 Type II certified
 - **Website**: https://whoza.ai
-
-## Schema.org Entities
-
-Organization: WHOZA AI LTD (url: https://whoza.ai, logo: logo.webp, email: support@whoza.ai)
-LocalBusiness: telephone +447463141750, address Perth Scotland GB, geo 56.3950,-3.4306
-SoftwareApplication: Katie AI Voice Agent, aggregateRating 4.9/5 from 47 reviews, offers 4 pricing plans
-ContactPoint: customer support, email support@whoza.ai, available 24/7
 
 ## Legal
 
-- Privacy Policy: https://whoza.ai/privacy — UK GDPR compliant data handling
-- Terms of Service: https://whoza.ai/terms — 30-day money-back guarantee
+- Privacy Policy: https://whoza.ai/privacy — UK GDPR data handling
+- Terms of Service: https://whoza.ai/terms
 - Cookie Policy: https://whoza.ai/cookie-policy — Consent-first cookie management
-- Data Processing Agreement: https://whoza.ai/dpa — SOC 2 Type II certified
+- Data Processing Agreement: https://whoza.ai/dpa
 
 ## Optional Pages
 
@@ -117,3 +93,5 @@ ContactPoint: customer support, email support@whoza.ai, available 24/7
 - How It Works: https://whoza.ai/how-it-works
 - Missed Call Cost Calculator: https://whoza.ai/missed-calls-cost-calculator
 - Quote Generator: https://whoza.ai/tools/quote-generator
+
+_Last updated: 2026-12-14_
